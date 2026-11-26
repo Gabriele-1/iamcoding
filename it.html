@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="it" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Gabriel — Sviluppatore Web Full Stack. Portfolio." />
+
+  <meta name="generator" content="Astro v5.13.2" />
+  <title>Gabriel — Sviluppatore Web Full Stack</title>
+  <script src="assets/js/color-modes.js"></script>
+  <link href="assets/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/dist/css/style.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+
+  <meta name="theme-color" content="#2fa08c" />
+</head>
+
+<body>
+  <!-- Barra di navigazione -->
+  <nav class="navbar navbar-expand-lg site-nav fixed-top">
+    <div class="container">
+      <a href="#" class="navbar-brand d-flex align-items-center text-decoration-none">
+        <span class="logo-word"><code>&lt; gabriel sta programmando &gt;</code></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Mostra/nascondi navigazione">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#about">Chi sono</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Competenze</a></li>
+          <li class="nav-item"><a class="nav-link" href="#beyond">Oltre il codice</a></li>
+          <li class="nav-item">
+            <!-- Link di contatto: scorre fino alla zona contatti sopra il footer -->
+            <a class="nav-link" href="#contact">Contatti</a>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <div class="lang-switch" aria-label="Cambia lingua">
+              <a class="lang-pill" href="index.html">EN</a>
+              <a class="lang-pill" href="es.html">ES</a>
+              <a class="lang-pill active" href="it.html" aria-current="page">IT</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <code class="code-heading code-heading-lg">gabriel@codes:~$ whoami</code>
+      <h1>Sviluppatore Web Full Stack</h1>
+      <p class="hero-sub">
+        Progetto e costruisco applicazioni web dall'inizio alla fine: dalle interfacce
+        responsive e facili da usare fino a un'architettura server-side solida.
+      </p>
+      <div class="d-flex justify-content-center gap-2">
+        <a href="#contact" class="btn btn-accent">Contattami</a>
+        <a href="#skills" class="btn btn-ghost">Vedi le mie competenze</a>
+      </div>
+      <p class="trust-line">Ruby on Rails · JavaScript · SQL · Git · Linux</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Chi sono -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Chi sono</h2>
+        <div class="text-block">
+          <p>
+            Sono uno <strong>sviluppatore web Full Stack</strong>, in grado di gestire sia lo sviluppo
+            front-end che back-end di applicazioni web. Ho l'esperienza e le conoscenze necessarie
+            per progettare e realizzare l'interfaccia utente (front-end) e, allo stesso tempo,
+            gestire l'architettura lato server (back-end).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competenze -->
+    <section id="skills" class="section pt-0">
+      <div class="container">
+        <h2 class="section-title"><code>&lt; Sviluppo Full Stack &amp; Sistemi Operativi &gt;</code></h2>
+        <div class="text-block mb-4">
+          <p>
+            Ho una solida padronanza di <strong>Ruby on Rails</strong>, che mi offre una base
+            concreta nello sviluppo web, e lavoro con facilità in ambienti <strong>Linux, Windows
+              e macOS</strong>. Qui sotto trovi un quadro più dettagliato di ogni area in cui opera.
+          </p>
+        </div>
+
+        <!-- Una card per competenza, spiegata -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5">
+          <div class="col">
+            <div class="card-custom">
+              <h3>HTML5 e CSS</h3>
+              <p>
+                Il livello strutturale e visivo di ogni progetto. Scrivo HTML semantico e
+                accessibile e creo CSS pulito e manutenibile per costruire layout responsive che
+                funzionano su qualsiasi dimensione di schermo, usando pratiche moderne e framework
+                come Bootstrap quando accelerano il lavoro.
+              </p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card-custom">
+              <h3>JavaScript</h3>
+              <p>
+                Il livello di comportamento del web. Uso JavaScript per rendere le pagine dinamiche
+                e interattive — gestione degli eventi, manipolazione del DOM e collegamento tra
+                front-end e servizi back-end — per un'esperienza fluida e vivace.
+              </p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card-custom">
+              <h3>Ruby e Ruby on Rails</h3>
+              <p>
+                Il mio stack back-end principale. La filosofia convention-over-configuration di
+                Rails mi permette di passare rapidamente dall'idea all'applicazione funzionante:
+                routing, controller, modelli, job in background e API RESTful pulite, seguendo le
+                buone pratiche MVC.
+              </p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card-custom">
+              <h3>Database — SQL, MySQL, PostgreSQL</h3>
+              <p>
+                I dati sono il cuore di ogni applicazione. Progetto schemi, scrivo query efficienti
+                e ottimizzo le prestazioni — indici, migrazioni e normalizzazione — così le
+                applicazioni restano veloci e affidabili man mano che crescono.
+              </p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card-custom">
+              <h3>Git</h3>
+              <p>
+                Version control fatto bene. Lavoro con branch, pull request e commit significativi,
+                favorendo la collaborazione, code review chiare e flussi di deployment sicuri e
+                ripetibili.
+              </p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card-custom">
+              <h3>Python</h3>
+              <p>
+                Un secondo linguaggio versatile. Uso Python per scripting, automazione e piccoli
+                strumenti, il che aggiunge flessibilità e mi consente di contribuire a stack
+                tecnologici diversi oltre l'ecosistema Rails.
+              </p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card-custom">
+              <h3>Linux · macOS · Windows</h3>
+              <p>
+                Sviluppo con agio sui tre sistemi operativi. Sono a mio agio nel terminale su Linux
+                e macOS — comandi shell, permessi, gestori di pacchetti — e rimango produttivo anche
+                su configurazioni basate su Windows.
+              </p>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Piccola sezione extra, subito dopo le icone -->
+        <section id="beyond" class="section pt-0">
+          <div class="container">
+            <h2 class="section-title">Oltre il codice</h2>
+            <div class="row g-4">
+              <div class="col-md-4">
+                <div class="step">
+                  <span class="step-num">01</span>
+                  <h3>Codice pulito e manutenibile</h3>
+                  <p>Preferisco codice leggibile e ben strutturato a soluzioni geniali di una riga — il me del futuro e
+                    i colleghi ringrazieranno.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="step">
+                  <span class="step-num">02</span>
+                  <h3>Apprendimento continuo</h3>
+                  <p>Lo sviluppo web non si ferma mai. Continuo a esplorare nuovi strumenti, framework e pratiche per
+                    restare efficace.</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="step">
+                  <span class="step-num">03</span>
+                  <h3>Prima la collaborazione</h3>
+                  <p>Comunicazione chiara, stime oneste e version control adeguato — il buon software è costruito da
+                    team, non da eroi solitari.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contatti -->
+        <section id="contact" class="section pt-0">
+          <div class="container contact-container">
+            <h2 class="section-title">Contatti</h2>
+            <p class="contact-intro">
+              Hai un progetto in mente o vuoi solo salutare? Scrivimi su Signal o via email —
+              di solito rispondo entro un giorno.
+            </p>
+            <div class="contact-methods">
+              <a class="contact-method" href="https://signal.me/#p/TUO-ID-SIGNAL" target="_blank" rel="noopener">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C6.48 2 2 5.94 2 10.8c0 2.63 1.32 4.99 3.4 6.62-.14.9-.52 2.32-1.4 3.58 0 0 2.16-.36 4.06-1.62.19-.13.44-.16.66-.09 1.02.31 2.12.48 3.28.48 5.52 0 10-3.96 10-8.97S17.52 2 12 2zm-4.5 10.25a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm4.5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm4.5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" />
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-label">Signal</span>
+                  <span class="contact-value">Scrivimi su Signal</span>
+                </span>
+              </a>
+              <a class="contact-method" href="mailto:tua.email@esempio.com">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                    <path
+                      d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.24-8 4.76-8-4.76V6.5l8 4.75 8-4.75v1.74z" />
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">tua.email@esempio.com</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-logo text-center">
+        <span class="logo-word"><code>&lt; creado por mí &gt;</code></span>
+      </div>
+      <div class="quick-contact justify-content-center">
+        <a class="contact-icon" href="https://github.com/gabriele-1" target="_blank" rel="noopener"
+          aria-label="Signal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+            <path
+              d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.67C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+          </svg>
+        </a>
+        <a class="contact-icon" href="https://signal.me/#p/TU-ID-DE-SIGNAL" target="_blank" rel="noopener"
+          aria-label="Signal">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+            <path
+              d="M12 2C6.48 2 2 5.94 2 10.8c0 2.63 1.32 4.99 3.4 6.62-.14.9-.52 2.32-1.4 3.58 0 0 2.16-.36 4.06-1.62.19-.13.44-.16.66-.09 1.02.31 2.12.48 3.28.48 5.52 0 10-3.96 10-8.97S17.52 2 12 2zm-4.5 10.25a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm4.5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm4.5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" />
+          </svg>
+        </a>
+        <a class="contact-icon" href="mailto:tu.correo@ejemplo.com" aria-label="Correo electrónico">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24">
+            <path
+              d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.24-8 4.76-8-4.76V6.5l8 4.75 8-4.75v1.74z" />
+          </svg>
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Gabriel — Todos los derechos reservados.</p>
+        <div class="footer-links">
+          <a href="index.html">EN</a> · <a href="es.html">ES</a> · <a href="it.html">IT</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
